@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Build scripts (not part of the portfolio)
+build_notebook.py
+
+# Claude Code settings
+.claude/
+
+# SQLite WAL files
+data/*.db-shm
+data/*.db-wal

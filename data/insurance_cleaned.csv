@@ -1,0 +1,501 @@
+client_id,line_of_business,industry,state,tenure_years,annual_premium,premium_increase_pct,claims_count,claims_total_paid,loss_ratio,effective_date,expiration_date,policy_status,renewed,days_until_expiration,high_claim_flag,tenure_bucket
+CLT-0001,Property,Hospitality,NY,4,19845,6.1,0,0.0,0.0,2023-11-24,2024-11-23,Active,1,-578,0,3-5 yrs
+CLT-0002,Cyber,Technology,NC,3,31931,3.0,2,10577.0,0.331,2023-02-27,2024-02-27,Cancelled,1,-848,0,3-5 yrs
+CLT-0003,Commercial Auto,Manufacturing,IL,3,11833,14.4,1,7164.0,0.605,2023-01-13,2024-01-13,Cancelled,1,-893,0,3-5 yrs
+CLT-0004,Cyber,Hospitality,NC,4,29634,10.0,0,0.0,0.0,2023-05-21,2024-05-20,Pending Renewal,1,-765,0,3-5 yrs
+CLT-0005,Cyber,Construction,FL,11,23746,3.0,3,44703.0,1.883,2023-05-06,2024-05-05,Active,1,-780,1,10+ yrs
+CLT-0006,Workers Comp,Retail,TX,1,53295,-0.5,1,10970.0,0.206,2023-04-25,2024-04-24,Active,1,-791,0,0-2 yrs
+CLT-0007,Commercial Auto,Retail,IL,14,7865,-1.2,1,5390.0,0.685,2023-03-13,2024-03-12,Cancelled,1,-834,0,10+ yrs
+CLT-0008,Commercial Auto,Manufacturing,OH,11,14953,9.7,2,7079.0,0.473,2023-02-22,2024-02-22,Active,0,-853,0,10+ yrs
+CLT-0009,Commercial Auto,Technology,NY,13,19810,2.3,2,9032.0,0.456,2023-12-13,2024-12-12,Cancelled,1,-559,0,10+ yrs
+CLT-0010,Cyber,Technology,OH,11,22332,14.6,2,19501.0,0.873,2023-10-07,2024-10-06,Active,1,-626,1,10+ yrs
+CLT-0011,Property,Construction,FL,2,64608,19.3,0,0.0,0.0,2023-02-14,2024-02-14,Active,0,-861,0,0-2 yrs
+CLT-0012,Commercial Auto,Manufacturing,IL,9,20742,13.4,2,28570.0,1.377,2023-10-30,2024-10-29,Active,1,-603,1,6-10 yrs
+CLT-0013,Cyber,Retail,IL,10,32136,20.8,1,3189.0,0.099,2023-08-05,2024-08-04,Active,1,-689,0,6-10 yrs
+CLT-0014,Workers Comp,Technology,IL,2,43067,6.8,2,18546.0,0.431,2023-01-17,2024-01-17,Active,1,-889,0,0-2 yrs
+CLT-0015,Property,Manufacturing,FL,5,63395,23.7,1,8650.0,0.136,2023-01-16,2024-01-16,Pending Renewal,0,-890,0,3-5 yrs
+CLT-0016,Workers Comp,Technology,FL,9,49851,-1.0,3,32617.0,0.654,2023-02-17,2024-02-17,Active,1,-858,0,6-10 yrs
+CLT-0017,Property,Hospitality,OH,9,50835,-1.9,2,19429.0,0.382,2023-04-22,2024-04-21,Cancelled,1,-794,0,6-10 yrs
+CLT-0018,Cyber,Technology,CA,8,35593,14.8,1,11244.0,0.316,2023-04-30,2024-04-29,Active,1,-786,0,6-10 yrs
+CLT-0019,General Liability,Retail,OH,1,10377,23.3,0,0.0,0.0,2023-09-16,2024-09-15,Active,0,-647,0,0-2 yrs
+CLT-0020,Property,Healthcare,NY,1,16653,19.3,1,4404.0,0.264,2023-11-05,2024-11-04,Active,0,-597,0,0-2 yrs
+CLT-0021,Workers Comp,Construction,TX,9,34690,-2.7,2,25193.0,0.726,2023-01-14,2024-01-14,Active,1,-892,0,6-10 yrs
+CLT-0022,Cyber,Construction,IL,13,8188,3.4,3,13436.0,1.641,2023-10-15,2024-10-14,Active,1,-618,1,10+ yrs
+CLT-0023,Property,Retail,CA,11,37529,22.9,0,0.0,0.0,2023-04-12,2024-04-11,Active,1,-804,0,10+ yrs
+CLT-0024,General Liability,Technology,TX,8,12310,2.6,1,7993.0,0.649,2023-11-29,2024-11-28,Pending Renewal,1,-573,0,6-10 yrs
+CLT-0025,General Liability,Manufacturing,CA,10,16380,18.4,2,18332.0,1.119,2023-12-26,2024-12-25,Pending Renewal,0,-546,1,6-10 yrs
+CLT-0026,Commercial Auto,Technology,NC,9,21955,19.8,3,41518.0,1.891,2023-10-07,2024-10-06,Cancelled,0,-626,1,6-10 yrs
+CLT-0027,Commercial Auto,Retail,NC,7,25677,9.9,1,13678.0,0.533,2023-08-03,2024-08-02,Active,1,-691,0,6-10 yrs
+CLT-0028,Workers Comp,Construction,GA,3,12258,6.6,1,12814.0,1.045,2023-04-23,2024-04-22,Active,0,-793,1,3-5 yrs
+CLT-0029,Property,Technology,NC,3,40383,8.5,3,27365.0,0.678,2023-08-18,2024-08-17,Active,1,-676,0,3-5 yrs
+CLT-0030,Property,Construction,OH,2,59539,1.8,2,23669.0,0.398,2023-10-29,2024-10-28,Active,1,-604,0,0-2 yrs
+CLT-0031,Commercial Auto,Manufacturing,NC,5,6356,21.7,2,18309.0,2.5,2023-05-23,2024-05-22,Active,0,-763,1,3-5 yrs
+CLT-0032,Property,Construction,FL,12,56348,8.5,2,26870.0,0.477,2023-01-04,2024-01-04,Pending Renewal,1,-902,0,10+ yrs
+CLT-0033,Property,Construction,IL,12,30679,21.5,3,23499.0,0.766,2023-03-23,2024-03-22,Active,1,-824,1,10+ yrs
+CLT-0034,General Liability,Healthcare,OH,3,15662,-1.8,2,29285.0,1.87,2023-12-24,2024-12-23,Active,0,-548,1,3-5 yrs
+CLT-0035,Commercial Auto,Healthcare,TX,14,26492,24.6,3,42563.0,1.607,2023-08-05,2024-08-04,Pending Renewal,0,-689,1,10+ yrs
+CLT-0036,Cyber,Hospitality,GA,6,15032,8.3,1,11899.0,0.792,2023-06-24,2024-06-23,Pending Renewal,1,-731,1,6-10 yrs
+CLT-0037,Commercial Auto,Healthcare,GA,2,20096,-3.6,0,0.0,0.0,2023-05-23,2024-05-22,Active,1,-763,0,0-2 yrs
+CLT-0038,Cyber,Construction,GA,12,38304,-3.9,0,0.0,0.0,2023-03-21,2024-03-20,Active,1,-826,0,10+ yrs
+CLT-0039,General Liability,Retail,TX,3,7235,17.4,0,0.0,0.0,2023-04-21,2024-04-20,Active,0,-795,0,3-5 yrs
+CLT-0040,Workers Comp,Construction,TX,5,39167,14.8,3,14950.0,0.382,2023-06-22,2024-06-21,Active,1,-733,0,3-5 yrs
+CLT-0041,Property,Retail,TX,12,63335,19.1,4,53004.0,0.837,2023-02-22,2024-02-22,Cancelled,0,-853,1,10+ yrs
+CLT-0042,General Liability,Retail,TX,11,9726,-1.8,0,0.0,0.0,2023-02-17,2024-02-17,Active,1,-858,0,10+ yrs
+CLT-0043,Property,Healthcare,GA,11,60292,-3.9,3,23636.0,0.392,2023-07-14,2024-07-13,Cancelled,1,-711,0,10+ yrs
+CLT-0044,Workers Comp,Technology,GA,1,35764,10.3,2,27676.0,0.774,2023-02-19,2024-02-19,Active,1,-856,1,0-2 yrs
+CLT-0045,Workers Comp,Manufacturing,CA,13,36747,6.6,2,20492.0,0.558,2023-07-03,2024-07-02,Cancelled,1,-722,0,10+ yrs
+CLT-0046,General Liability,Healthcare,OH,1,24388,8.9,0,0.0,0.0,2023-06-26,2024-06-25,Active,1,-729,0,0-2 yrs
+CLT-0047,Workers Comp,Healthcare,IL,10,22447,24.7,3,29115.0,1.297,2023-11-06,2024-11-05,Cancelled,0,-596,1,6-10 yrs
+CLT-0048,Cyber,Technology,NC,9,42570,24.1,1,7454.0,0.175,2023-05-16,2024-05-15,Active,1,-770,0,6-10 yrs
+CLT-0049,Workers Comp,Manufacturing,NC,7,51630,23.3,2,24855.0,0.481,2023-01-23,2024-01-23,Active,1,-883,0,6-10 yrs
+CLT-0050,Property,Construction,FL,1,45391,18.5,1,6033.0,0.133,2023-08-24,2024-08-23,Active,0,-670,0,0-2 yrs
+CLT-0051,Property,Hospitality,GA,12,54088,5.6,1,14266.0,0.264,2023-10-02,2024-10-01,Active,1,-631,0,10+ yrs
+CLT-0052,Property,Hospitality,FL,14,44674,7.4,1,13727.0,0.307,2023-03-05,2024-03-04,Active,1,-842,0,10+ yrs
+CLT-0053,Property,Unknown,OH,8,37641,11.5,1,7049.0,0.187,2023-07-13,2024-07-12,Active,1,-712,0,6-10 yrs
+CLT-0054,Cyber,Healthcare,OH,3,32280,19.9,1,11753.0,0.364,2023-02-10,2024-02-10,Active,0,-865,0,3-5 yrs
+CLT-0055,Commercial Auto,Manufacturing,FL,8,16942,-2.9,3,29636.0,1.749,2023-10-10,2024-10-09,Pending Renewal,1,-623,1,6-10 yrs
+CLT-0056,General Liability,Healthcare,GA,5,23924,7.7,1,7051.0,0.295,2023-05-31,2024-05-30,Active,1,-755,0,3-5 yrs
+CLT-0057,Property,Retail,FL,1,54110,-2.5,2,29724.0,0.549,2023-11-18,2024-11-17,Active,1,-584,0,0-2 yrs
+CLT-0058,Workers Comp,Healthcare,NC,7,30640,10.4,0,0.0,0.0,2023-11-13,2024-11-12,Active,1,-589,0,6-10 yrs
+CLT-0059,Property,Healthcare,CA,5,13241,22.0,3,18095.0,1.367,2023-07-05,2024-07-04,Active,0,-720,1,3-5 yrs
+CLT-0060,Workers Comp,Construction,NC,6,16379,18.5,1,0.0,0.564,2023-10-23,2024-10-22,Active,1,-610,0,6-10 yrs
+CLT-0061,Workers Comp,Construction,NY,6,28737,1.8,0,0.0,0.0,2023-04-09,2024-04-08,Pending Renewal,1,-807,0,6-10 yrs
+CLT-0062,Property,Construction,GA,8,50865,24.3,1,10067.0,0.198,2023-12-27,2024-12-26,Active,1,-545,0,6-10 yrs
+CLT-0063,Cyber,Hospitality,GA,9,29747,15.0,2,24040.0,0.808,2023-02-05,2024-02-05,Pending Renewal,1,-870,1,6-10 yrs
+CLT-0064,Workers Comp,Retail,IL,2,38263,-4.7,0,0.0,0.0,2023-01-24,2024-01-24,Active,1,-882,0,0-2 yrs
+CLT-0065,Workers Comp,Construction,TX,9,30567,2.7,0,0.0,0.0,2023-12-05,2024-12-04,Active,1,-567,0,6-10 yrs
+CLT-0066,Property,Manufacturing,NY,12,44865,2.8,2,7284.0,0.162,2023-04-27,2024-04-26,Cancelled,1,-789,0,10+ yrs
+CLT-0067,Workers Comp,Hospitality,OH,11,23805,-2.9,1,7518.0,0.316,2023-05-29,2024-05-28,Cancelled,1,-757,0,10+ yrs
+CLT-0068,Workers Comp,Technology,GA,10,30158,23.8,1,5784.0,0.192,2023-02-10,2024-02-10,Active,0,-865,0,6-10 yrs
+CLT-0069,Property,Manufacturing,FL,9,51935,9.3,2,12368.0,0.238,2023-04-30,2024-04-29,Active,1,-786,0,6-10 yrs
+CLT-0070,Property,Unknown,NY,13,58950,21.9,1,9652.0,0.164,2023-02-21,2024-02-21,Active,1,-854,0,10+ yrs
+CLT-0071,General Liability,Construction,IL,10,19009,4.7,2,10788.0,0.568,2023-07-14,2024-07-13,Pending Renewal,1,-711,0,6-10 yrs
+CLT-0072,Cyber,Technology,OH,10,9137,-1.2,1,6527.0,0.714,2023-05-23,2024-05-22,Active,1,-763,0,6-10 yrs
+CLT-0073,Cyber,Technology,TX,7,13562,9.2,0,0.0,0.0,2023-08-21,2024-08-20,Active,1,-673,0,6-10 yrs
+CLT-0074,Workers Comp,Hospitality,TX,1,9938,-1.6,4,57528.0,2.5,2023-11-22,2024-11-21,Active,0,-580,1,0-2 yrs
+CLT-0075,Cyber,Technology,IL,7,31997,9.6,0,0.0,0.0,2023-07-06,2024-07-05,Pending Renewal,1,-719,0,6-10 yrs
+CLT-0076,Workers Comp,Retail,IL,10,23954,22.6,1,10319.0,0.431,2023-03-25,2024-03-24,Active,0,-822,0,6-10 yrs
+CLT-0077,General Liability,Construction,FL,5,22274,10.6,2,28188.0,1.266,2023-07-09,2024-07-08,Active,0,-716,1,3-5 yrs
+CLT-0078,Property,Technology,GA,6,38130,13.5,0,0.0,0.0,2023-07-01,2024-06-30,Active,1,-724,0,6-10 yrs
+CLT-0079,Property,Hospitality,TX,10,15483,-0.3,2,20158.0,1.302,2023-04-18,2024-04-17,Active,1,-798,1,6-10 yrs
+CLT-0080,Property,Retail,OH,7,33179,-3.7,2,6154.0,0.185,2023-12-10,2024-12-09,Active,1,-562,0,6-10 yrs
+CLT-0081,Cyber,Healthcare,NY,14,15771,-1.7,2,24540.0,1.556,2023-05-17,2024-05-16,Active,0,-769,1,10+ yrs
+CLT-0082,General Liability,Healthcare,OH,5,18551,13.0,1,11429.0,0.616,2023-12-26,2024-12-25,Pending Renewal,1,-546,0,3-5 yrs
+CLT-0083,Cyber,Retail,CA,7,15134,-2.1,2,20766.0,1.372,2023-12-16,2024-12-15,Active,1,-556,1,6-10 yrs
+CLT-0084,Cyber,Hospitality,CA,9,39016,6.3,2,24250.0,0.622,2023-11-28,2024-11-27,Cancelled,1,-574,0,6-10 yrs
+CLT-0085,General Liability,Retail,IL,3,11225,11.5,1,9155.0,0.816,2023-02-06,2024-02-06,Active,0,-869,1,3-5 yrs
+CLT-0086,General Liability,Construction,FL,8,34823,6.7,3,34346.0,0.986,2023-11-08,2024-11-07,Pending Renewal,0,-594,1,6-10 yrs
+CLT-0087,General Liability,Construction,CA,2,18477,-0.1,2,28444.0,1.539,2023-11-22,2024-11-21,Cancelled,0,-580,1,0-2 yrs
+CLT-0088,General Liability,Healthcare,TX,11,31387,3.2,1,7509.0,0.239,2023-03-29,2024-03-28,Active,1,-818,0,10+ yrs
+CLT-0089,Property,Technology,OH,7,45582,22.8,2,0.0,0.504,2023-10-01,2024-09-30,Active,1,-632,0,6-10 yrs
+CLT-0090,Commercial Auto,Hospitality,OH,13,21045,15.3,2,17416.0,0.828,2023-05-06,2024-05-05,Active,0,-780,1,10+ yrs
+CLT-0091,Commercial Auto,Healthcare,IL,2,21773,9.9,3,33278.0,1.528,2023-03-25,2024-03-24,Active,0,-822,1,0-2 yrs
+CLT-0092,General Liability,Technology,GA,14,21145,-4.6,2,24309.0,1.15,2023-08-25,2024-08-24,Active,1,-669,1,10+ yrs
+CLT-0093,Commercial Auto,Technology,GA,4,16724,24.8,2,7090.0,0.424,2023-07-14,2024-07-13,Active,0,-711,0,3-5 yrs
+CLT-0094,Commercial Auto,Construction,NY,7,16064,15.1,3,32277.0,2.009,2023-05-19,2024-05-18,Active,0,-767,1,6-10 yrs
+CLT-0095,General Liability,Manufacturing,IL,3,23641,4.5,3,17162.0,0.726,2023-11-24,2024-11-23,Active,1,-578,0,3-5 yrs
+CLT-0096,Commercial Auto,Manufacturing,NC,2,5161,21.4,3,33121.0,2.5,2023-12-19,2024-12-18,Active,0,-553,1,0-2 yrs
+CLT-0097,Cyber,Retail,NY,11,22331,2.8,1,8619.0,0.386,2023-10-13,2024-10-12,Active,1,-620,0,10+ yrs
+CLT-0098,Workers Comp,Construction,NC,10,36278,11.3,0,0.0,0.0,2023-04-23,2024-04-22,Active,1,-793,0,6-10 yrs
+CLT-0099,Workers Comp,Technology,GA,7,35897,14.1,1,4480.0,0.125,2023-12-17,2024-12-16,Active,1,-555,0,6-10 yrs
+CLT-0100,General Liability,Hospitality,IL,1,29788,1.6,1,10515.0,0.353,2023-06-16,2024-06-15,Pending Renewal,1,-739,0,0-2 yrs
+CLT-0101,Property,Manufacturing,NC,14,47025,24.4,1,6341.0,0.135,2023-01-29,2024-01-29,Active,0,-877,0,10+ yrs
+CLT-0102,General Liability,Technology,IL,8,35763,17.4,1,0.0,0.37,2023-04-28,2024-04-27,Active,1,-788,0,6-10 yrs
+CLT-0103,Property,Manufacturing,IL,3,26611,11.7,3,42421.0,1.594,2023-01-17,2024-01-17,Active,0,-889,1,3-5 yrs
+CLT-0104,Workers Comp,Manufacturing,GA,12,25161,0.4,3,44870.0,1.783,2023-06-11,2024-06-10,Cancelled,1,-744,1,10+ yrs
+CLT-0105,General Liability,Manufacturing,NY,12,17515,-3.4,2,25104.0,1.433,2023-07-25,2024-07-24,Active,0,-700,1,10+ yrs
+CLT-0106,Cyber,Hospitality,NY,13,24967,4.6,3,36134.0,1.447,2023-05-18,2024-05-17,Pending Renewal,0,-768,1,10+ yrs
+CLT-0107,Commercial Auto,Construction,IL,2,23309,17.6,1,5586.0,0.24,2023-02-03,2024-02-03,Cancelled,0,-872,0,0-2 yrs
+CLT-0108,Property,Hospitality,CA,3,23968,3.1,0,0.0,0.0,2023-04-19,2024-04-18,Cancelled,1,-797,0,3-5 yrs
+CLT-0109,Commercial Auto,Healthcare,FL,5,21960,11.2,0,0.0,0.0,2023-10-18,2024-10-17,Cancelled,1,-615,0,3-5 yrs
+CLT-0110,Commercial Auto,Technology,GA,11,13619,16.8,1,12280.0,0.902,2023-06-11,2024-06-10,Active,0,-744,1,10+ yrs
+CLT-0111,General Liability,Construction,FL,8,24055,-1.8,0,0.0,0.0,2023-04-19,2024-04-18,Active,1,-797,0,6-10 yrs
+CLT-0112,Commercial Auto,Construction,FL,10,18732,15.6,0,0.0,0.0,2023-12-02,2024-12-01,Active,0,-570,0,6-10 yrs
+CLT-0113,Cyber,Construction,NY,7,21481,9.7,5,70342.0,2.5,2023-09-13,2024-09-12,Active,1,-650,1,6-10 yrs
+CLT-0114,Commercial Auto,Construction,NY,7,16033,24.0,2,22694.0,1.415,2023-07-22,2024-07-21,Cancelled,0,-703,1,6-10 yrs
+CLT-0115,General Liability,Hospitality,CA,12,18390,9.7,1,10329.0,0.562,2023-11-26,2024-11-25,Cancelled,1,-576,0,10+ yrs
+CLT-0116,Cyber,Construction,FL,7,10092,-0.5,1,5398.0,0.535,2023-08-23,2024-08-22,Pending Renewal,1,-671,0,6-10 yrs
+CLT-0117,Workers Comp,Retail,FL,8,28672,5.3,3,10998.0,0.384,2023-03-15,2024-03-14,Active,1,-832,0,6-10 yrs
+CLT-0118,Commercial Auto,Technology,IL,1,6691,7.4,0,0.0,0.0,2023-05-16,2024-05-15,Cancelled,1,-770,0,0-2 yrs
+CLT-0119,General Liability,Construction,NY,4,18150,17.7,2,21636.0,1.192,2023-03-13,2024-03-12,Active,0,-834,1,3-5 yrs
+CLT-0120,Workers Comp,Technology,FL,13,35681,17.3,1,5529.0,0.155,2023-05-07,2024-05-06,Pending Renewal,1,-779,0,10+ yrs
+CLT-0121,Workers Comp,Retail,OH,6,35073,13.4,1,9677.0,0.276,2023-10-15,2024-10-14,Active,1,-618,0,6-10 yrs
+CLT-0122,Property,Retail,CA,9,47444,-1.8,2,26555.0,0.56,2023-10-03,2024-10-02,Pending Renewal,1,-630,0,6-10 yrs
+CLT-0123,Cyber,Technology,NC,13,11072,-0.5,2,26041.0,2.352,2023-05-15,2024-05-14,Active,0,-771,1,10+ yrs
+CLT-0124,Commercial Auto,Manufacturing,OH,2,19172,-2.2,0,0.0,0.0,2023-10-27,2024-10-26,Active,1,-606,0,0-2 yrs
+CLT-0125,General Liability,Healthcare,OH,1,15364,12.3,1,7390.0,0.481,2023-08-08,2024-08-07,Active,1,-686,0,0-2 yrs
+CLT-0126,Property,Manufacturing,NC,13,32947,21.3,3,20449.0,0.621,2023-10-26,2024-10-25,Active,1,-607,0,10+ yrs
+CLT-0127,Cyber,Manufacturing,GA,10,39674,8.0,0,0.0,0.0,2023-07-24,2024-07-23,Active,1,-701,0,6-10 yrs
+CLT-0128,Property,Hospitality,GA,12,11496,-0.2,0,0.0,0.0,2023-07-05,2024-07-04,Pending Renewal,1,-720,0,10+ yrs
+CLT-0129,Cyber,Manufacturing,CA,14,29565,11.7,2,8101.0,0.274,2023-04-23,2024-04-22,Cancelled,1,-793,0,10+ yrs
+CLT-0130,Cyber,Construction,OH,2,29951,19.4,4,25574.0,0.854,2023-03-12,2024-03-11,Pending Renewal,0,-835,1,0-2 yrs
+CLT-0131,Commercial Auto,Hospitality,FL,7,13424,17.3,2,16045.0,1.195,2023-09-18,2024-09-17,Active,0,-645,1,6-10 yrs
+CLT-0132,Cyber,Hospitality,NY,3,16388,21.4,1,6510.0,0.397,2023-09-10,2024-09-09,Cancelled,0,-653,0,3-5 yrs
+CLT-0133,Property,Retail,CA,10,23907,3.3,1,6986.0,0.292,2023-02-16,2024-02-16,Pending Renewal,1,-859,0,6-10 yrs
+CLT-0134,Cyber,Manufacturing,IL,2,40639,0.8,0,0.0,0.0,2023-01-25,2024-01-25,Active,0,-881,0,0-2 yrs
+CLT-0135,Commercial Auto,Retail,NC,14,14445,21.4,3,10493.0,0.726,2023-02-26,2024-02-26,Active,1,-849,0,10+ yrs
+CLT-0136,Commercial Auto,Technology,OH,11,11945,14.7,3,31935.0,2.5,2023-03-20,2024-03-19,Active,0,-827,1,10+ yrs
+CLT-0137,Property,Healthcare,CA,7,35682,4.3,1,10167.0,0.285,2023-11-18,2024-11-17,Active,1,-584,0,6-10 yrs
+CLT-0138,Workers Comp,Hospitality,TX,13,39122,17.3,0,0.0,0.0,2023-03-23,2024-03-22,Cancelled,1,-824,0,10+ yrs
+CLT-0139,Workers Comp,Technology,TX,13,15559,19.5,4,21230.0,1.364,2023-12-15,2024-12-14,Active,0,-557,1,10+ yrs
+CLT-0140,Cyber,Technology,GA,2,24353,13.4,1,6547.0,0.269,2023-08-05,2024-08-04,Cancelled,1,-689,0,0-2 yrs
+CLT-0141,General Liability,Construction,NC,3,23636,15.6,1,10435.0,0.441,2023-11-02,2024-11-01,Pending Renewal,0,-600,0,3-5 yrs
+CLT-0142,Cyber,Healthcare,NY,11,43071,6.3,2,20391.0,0.473,2023-02-02,2024-02-02,Active,1,-873,0,10+ yrs
+CLT-0143,Property,Technology,FL,7,24889,11.2,5,45379.0,1.823,2023-07-17,2024-07-16,Pending Renewal,1,-708,1,6-10 yrs
+CLT-0144,Property,Technology,NY,14,30758,10.7,3,21614.0,0.703,2023-07-15,2024-07-14,Active,1,-710,0,10+ yrs
+CLT-0145,Property,Healthcare,NY,4,31864,20.4,0,0.0,0.0,2023-11-02,2024-11-01,Cancelled,0,-600,0,3-5 yrs
+CLT-0146,Property,Healthcare,NY,13,44304,20.2,4,28308.0,0.639,2023-08-28,2024-08-27,Active,1,-666,0,10+ yrs
+CLT-0147,Property,Technology,NC,14,30620,20.0,1,8467.0,0.277,2023-09-28,2024-09-27,Active,0,-635,0,10+ yrs
+CLT-0148,Commercial Auto,Healthcare,NY,1,16504,-4.7,0,0.0,0.0,2023-05-09,2024-05-08,Active,1,-777,0,0-2 yrs
+CLT-0149,Workers Comp,Technology,IL,13,44180,17.5,1,9516.0,0.215,2023-10-11,2024-10-10,Cancelled,1,-622,0,10+ yrs
+CLT-0150,Property,Technology,NC,14,49796,17.8,2,14325.0,0.288,2023-01-06,2024-01-06,Active,1,-900,0,10+ yrs
+CLT-0151,General Liability,Construction,IL,5,19391,15.4,3,24683.0,1.273,2023-12-15,2024-12-14,Active,0,-557,1,3-5 yrs
+CLT-0152,General Liability,Manufacturing,NC,12,31926,17.7,1,12533.0,0.393,2023-02-28,2024-02-28,Cancelled,1,-847,0,10+ yrs
+CLT-0153,General Liability,Technology,GA,9,22744,20.3,2,12675.0,0.557,2023-12-16,2024-12-15,Pending Renewal,1,-556,0,6-10 yrs
+CLT-0154,General Liability,Retail,CA,8,22197,9.1,2,9414.0,0.424,2023-10-02,2024-10-01,Active,1,-631,0,6-10 yrs
+CLT-0155,Commercial Auto,Hospitality,TX,12,5269,10.1,1,6757.0,1.282,2023-05-17,2024-05-16,Active,0,-769,1,10+ yrs
+CLT-0156,General Liability,Manufacturing,NY,9,35600,-1.3,2,26388.0,0.741,2023-11-25,2024-11-24,Active,1,-577,0,6-10 yrs
+CLT-0157,Property,Manufacturing,GA,10,17763,6.6,3,12203.0,0.687,2023-06-24,2024-06-23,Pending Renewal,1,-731,0,6-10 yrs
+CLT-0158,Cyber,Manufacturing,CA,14,16167,14.3,2,29800.0,1.843,2023-02-27,2024-02-27,Cancelled,1,-848,1,10+ yrs
+CLT-0159,General Liability,Construction,TX,9,7550,18.4,2,18984.0,2.5,2023-05-31,2024-05-30,Active,0,-755,1,6-10 yrs
+CLT-0160,Commercial Auto,Technology,OH,7,18900,1.5,2,29636.0,1.568,2023-08-11,2024-08-10,Active,1,-683,1,6-10 yrs
+CLT-0161,Commercial Auto,Construction,FL,4,9555,-0.9,2,28535.0,2.5,2023-03-22,2024-03-21,Cancelled,0,-825,1,3-5 yrs
+CLT-0162,General Liability,Technology,IL,5,11400,14.9,0,0.0,0.0,2023-08-21,2024-08-20,Cancelled,1,-673,0,3-5 yrs
+CLT-0163,Cyber,Unknown,OH,1,10820,-4.9,0,0.0,0.0,2023-01-02,2024-01-02,Active,1,-904,0,0-2 yrs
+CLT-0164,General Liability,Construction,NC,14,9099,0.4,4,19914.0,2.189,2023-05-15,2024-05-14,Active,0,-771,1,10+ yrs
+CLT-0165,Commercial Auto,Hospitality,TX,1,17655,-4.1,1,5879.0,0.333,2023-09-14,2024-09-13,Active,1,-649,0,0-2 yrs
+CLT-0166,Workers Comp,Retail,OH,3,39969,0.0,4,46086.0,1.153,2023-04-02,2024-04-01,Cancelled,0,-814,1,3-5 yrs
+CLT-0167,Property,Construction,FL,13,32855,0.4,2,12550.0,0.382,2023-09-17,2024-09-16,Active,1,-646,0,10+ yrs
+CLT-0168,Commercial Auto,Hospitality,GA,14,15297,6.6,1,7097.0,0.464,2023-02-24,2024-02-24,Active,1,-851,0,10+ yrs
+CLT-0169,General Liability,Healthcare,TX,8,26579,7.1,1,8385.0,0.315,2023-11-17,2024-11-16,Active,1,-585,0,6-10 yrs
+CLT-0170,Property,Retail,OH,14,11955,21.2,2,27917.0,2.335,2023-06-02,2024-06-01,Cancelled,0,-753,1,10+ yrs
+CLT-0171,General Liability,Construction,IL,2,15693,10.3,1,5272.0,0.336,2023-11-24,2024-11-23,Active,1,-578,0,0-2 yrs
+CLT-0172,General Liability,Manufacturing,IL,4,35192,16.7,0,0.0,0.0,2023-09-17,2024-09-16,Active,1,-646,0,3-5 yrs
+CLT-0173,Workers Comp,Healthcare,CA,2,35105,-1.9,2,7442.0,0.212,2023-11-08,2024-11-07,Active,1,-594,0,0-2 yrs
+CLT-0174,Property,Healthcare,OH,14,24982,1.8,1,13857.0,0.555,2023-04-12,2024-04-11,Active,1,-804,0,10+ yrs
+CLT-0175,Property,Hospitality,NY,5,39695,16.1,0,0.0,0.0,2023-03-20,2024-03-19,Active,0,-827,0,3-5 yrs
+CLT-0176,Workers Comp,Healthcare,OH,9,24419,-3.4,1,6276.0,0.257,2023-07-11,2024-07-10,Active,1,-714,0,6-10 yrs
+CLT-0177,Commercial Auto,Retail,GA,1,16475,9.6,2,10252.0,0.622,2023-03-24,2024-03-23,Active,1,-823,0,0-2 yrs
+CLT-0178,General Liability,Construction,TX,5,9772,13.0,2,13062.0,1.337,2023-10-04,2024-10-03,Active,0,-629,1,3-5 yrs
+CLT-0179,Cyber,Construction,TX,14,12476,13.1,3,13132.0,1.053,2023-09-29,2024-09-28,Active,0,-634,1,10+ yrs
+CLT-0180,General Liability,Manufacturing,GA,9,10306,-4.3,3,42895.0,2.5,2023-01-01,2024-01-01,Active,1,-905,1,6-10 yrs
+CLT-0181,General Liability,Hospitality,OH,1,34194,4.7,0,0.0,0.0,2023-11-03,2024-11-02,Cancelled,1,-599,0,0-2 yrs
+CLT-0182,Commercial Auto,Manufacturing,GA,9,20990,14.1,0,0.0,0.0,2023-06-15,2024-06-14,Pending Renewal,1,-740,0,6-10 yrs
+CLT-0183,General Liability,Healthcare,FL,8,10871,-0.5,4,53518.0,2.5,2023-09-08,2024-09-07,Active,0,-655,1,6-10 yrs
+CLT-0184,Workers Comp,Manufacturing,NC,4,17475,15.9,0,0.0,0.0,2023-01-10,2024-01-10,Active,1,-896,0,3-5 yrs
+CLT-0185,Workers Comp,Retail,GA,12,41887,17.4,3,34816.0,0.831,2023-02-27,2024-02-27,Active,0,-848,1,10+ yrs
+CLT-0186,Property,Construction,IL,11,19589,24.5,2,26547.0,1.355,2023-07-05,2024-07-04,Pending Renewal,0,-720,1,10+ yrs
+CLT-0187,Cyber,Healthcare,GA,10,16296,1.3,2,14562.0,0.894,2023-06-07,2024-06-06,Cancelled,0,-748,1,6-10 yrs
+CLT-0188,General Liability,Manufacturing,TX,5,34900,19.8,4,48358.0,1.386,2023-05-03,2024-05-02,Pending Renewal,0,-783,1,3-5 yrs
+CLT-0189,General Liability,Hospitality,IL,13,13659,10.6,2,13081.0,0.958,2023-01-30,2024-01-30,Active,1,-876,1,10+ yrs
+CLT-0190,Commercial Auto,Retail,TX,5,19386,6.2,1,6586.0,0.34,2023-05-04,2024-05-03,Active,0,-782,0,3-5 yrs
+CLT-0191,Workers Comp,Retail,CA,11,53038,-1.3,3,12854.0,0.242,2023-10-18,2024-10-17,Active,1,-615,0,10+ yrs
+CLT-0192,Cyber,Manufacturing,NY,12,21536,17.1,2,16561.0,0.769,2023-02-10,2024-02-10,Active,1,-865,1,10+ yrs
+CLT-0193,Property,Construction,TX,6,11963,2.1,3,35269.0,2.5,2023-02-13,2024-02-13,Active,1,-862,1,6-10 yrs
+CLT-0194,Workers Comp,Manufacturing,IL,7,19986,6.1,1,14282.0,0.715,2023-09-06,2024-09-05,Active,1,-657,0,6-10 yrs
+CLT-0195,Property,Healthcare,CA,8,56698,-3.1,1,10245.0,0.181,2023-02-05,2024-02-05,Pending Renewal,1,-870,0,6-10 yrs
+CLT-0196,Commercial Auto,Manufacturing,TX,14,23953,19.0,4,53430.0,2.231,2023-09-30,2024-09-29,Active,0,-633,1,10+ yrs
+CLT-0197,Commercial Auto,Retail,FL,8,21791,18.0,3,38609.0,1.772,2023-03-06,2024-03-05,Active,0,-841,1,6-10 yrs
+CLT-0198,General Liability,Manufacturing,GA,11,9393,17.0,2,10160.0,1.082,2023-03-07,2024-03-06,Pending Renewal,0,-840,1,10+ yrs
+CLT-0199,Cyber,Construction,NY,14,37331,4.0,3,26489.0,0.71,2023-12-04,2024-12-03,Active,1,-568,0,10+ yrs
+CLT-0200,Property,Hospitality,TX,13,61527,0.2,2,8806.0,0.143,2023-09-01,2024-08-31,Active,1,-662,0,10+ yrs
+CLT-0201,Workers Comp,Technology,CA,2,36027,14.1,1,11185.0,0.31,2023-10-09,2024-10-08,Active,1,-624,0,0-2 yrs
+CLT-0202,Commercial Auto,Manufacturing,FL,9,25669,9.9,2,28797.0,1.122,2023-03-26,2024-03-25,Active,0,-821,1,6-10 yrs
+CLT-0203,General Liability,Construction,OH,7,30805,0.3,2,9290.0,0.302,2023-05-16,2024-05-15,Active,1,-770,0,6-10 yrs
+CLT-0204,General Liability,Construction,CA,4,26009,15.6,2,23613.0,0.908,2023-09-28,2024-09-27,Pending Renewal,0,-635,1,3-5 yrs
+CLT-0205,Property,Hospitality,GA,4,42745,9.7,0,0.0,0.0,2023-11-07,2024-11-06,Active,0,-595,0,3-5 yrs
+CLT-0206,Commercial Auto,Retail,CA,11,12342,17.4,0,0.0,0.0,2023-08-05,2024-08-04,Cancelled,0,-689,0,10+ yrs
+CLT-0207,Cyber,Construction,FL,8,13473,17.2,0,0.0,0.0,2023-04-19,2024-04-18,Active,1,-797,0,6-10 yrs
+CLT-0208,Commercial Auto,Construction,CA,4,18111,23.5,2,14523.0,0.802,2023-10-04,2024-10-03,Pending Renewal,0,-629,1,3-5 yrs
+CLT-0209,Property,Construction,FL,13,28496,1.1,4,14171.0,0.497,2023-12-20,2024-12-19,Active,1,-552,0,10+ yrs
+CLT-0210,Property,Construction,TX,6,58654,12.0,2,11229.0,0.191,2023-04-13,2024-04-12,Active,1,-803,0,6-10 yrs
+CLT-0211,Commercial Auto,Healthcare,NC,5,26850,24.4,1,3182.0,0.119,2023-06-09,2024-06-08,Active,0,-746,0,3-5 yrs
+CLT-0212,Property,Healthcare,FL,3,52383,-0.0,6,59862.0,1.143,2023-07-24,2024-07-23,Active,0,-701,1,3-5 yrs
+CLT-0213,Commercial Auto,Retail,FL,13,6535,16.0,1,4270.0,0.653,2023-12-10,2024-12-09,Active,1,-562,0,10+ yrs
+CLT-0214,Workers Comp,Manufacturing,NY,14,21990,12.6,1,13476.0,0.613,2023-11-29,2024-11-28,Cancelled,1,-573,0,10+ yrs
+CLT-0215,Commercial Auto,Construction,FL,10,6954,12.6,1,9277.0,1.334,2023-07-11,2024-07-10,Active,0,-714,1,6-10 yrs
+CLT-0216,Commercial Auto,Hospitality,FL,11,19136,15.9,2,22792.0,1.191,2023-08-13,2024-08-12,Cancelled,0,-681,1,10+ yrs
+CLT-0217,Property,Manufacturing,OH,2,53085,22.9,1,7930.0,0.149,2023-09-22,2024-09-21,Active,0,-641,0,0-2 yrs
+CLT-0218,Property,Hospitality,NC,9,61912,18.5,1,9726.0,0.157,2023-08-20,2024-08-19,Cancelled,1,-674,0,6-10 yrs
+CLT-0219,General Liability,Manufacturing,TX,10,19145,-3.3,1,14311.0,0.748,2023-03-03,2024-03-02,Active,1,-844,0,6-10 yrs
+CLT-0220,General Liability,Retail,GA,9,33041,20.6,4,15971.0,0.483,2023-05-07,2024-05-06,Active,1,-779,0,6-10 yrs
+CLT-0221,Workers Comp,Construction,NY,1,48505,1.8,1,6047.0,0.125,2023-04-26,2024-04-25,Cancelled,1,-790,0,0-2 yrs
+CLT-0222,General Liability,Construction,OH,10,15515,6.3,0,0.0,0.0,2023-02-02,2024-02-02,Active,1,-873,0,6-10 yrs
+CLT-0223,Commercial Auto,Technology,IL,3,24050,8.9,0,0.0,0.0,2023-06-23,2024-06-22,Active,1,-732,0,3-5 yrs
+CLT-0224,Property,Hospitality,NC,8,31661,9.4,1,3907.0,0.123,2023-01-11,2024-01-11,Active,1,-895,0,6-10 yrs
+CLT-0225,General Liability,Manufacturing,TX,6,14906,8.1,3,22015.0,1.477,2023-10-29,2024-10-28,Pending Renewal,1,-604,1,6-10 yrs
+CLT-0226,General Liability,Manufacturing,TX,5,25472,23.1,5,20530.0,0.806,2023-10-11,2024-10-10,Active,0,-622,1,3-5 yrs
+CLT-0227,Workers Comp,Healthcare,IL,5,23777,16.2,2,20041.0,0.843,2023-04-28,2024-04-27,Pending Renewal,0,-788,1,3-5 yrs
+CLT-0228,Workers Comp,Technology,GA,6,37359,13.9,1,5715.0,0.153,2023-10-29,2024-10-28,Active,1,-604,0,6-10 yrs
+CLT-0229,Commercial Auto,Healthcare,FL,7,18221,-3.5,1,13748.0,0.755,2023-04-23,2024-04-22,Active,1,-793,1,6-10 yrs
+CLT-0230,Property,Healthcare,OH,1,41989,22.1,2,24804.0,0.591,2023-01-04,2024-01-04,Cancelled,1,-902,0,0-2 yrs
+CLT-0231,Workers Comp,Healthcare,CA,9,26118,22.3,1,11396.0,0.436,2023-02-06,2024-02-06,Active,1,-869,0,6-10 yrs
+CLT-0232,General Liability,Hospitality,NY,3,22454,18.4,1,10403.0,0.463,2023-12-29,2024-12-28,Active,1,-543,0,3-5 yrs
+CLT-0233,Property,Hospitality,CA,4,43806,-4.8,3,40084.0,0.915,2023-11-20,2024-11-19,Active,0,-582,1,3-5 yrs
+CLT-0234,Property,Retail,IL,10,41012,-3.3,4,22706.0,0.554,2023-01-31,2024-01-31,Cancelled,1,-875,0,6-10 yrs
+CLT-0235,General Liability,Retail,TX,1,19332,1.8,1,13477.0,0.697,2023-04-28,2024-04-27,Cancelled,1,-788,0,0-2 yrs
+CLT-0236,Workers Comp,Healthcare,GA,13,9660,-1.1,1,12473.0,1.291,2023-02-04,2024-02-04,Active,1,-871,1,10+ yrs
+CLT-0237,General Liability,Technology,TX,11,23611,7.0,2,23955.0,1.015,2023-01-17,2024-01-17,Cancelled,0,-889,1,10+ yrs
+CLT-0238,Property,Manufacturing,NY,10,20264,22.7,2,19470.0,0.961,2023-06-19,2024-06-18,Active,0,-736,1,6-10 yrs
+CLT-0239,Cyber,Hospitality,TX,3,31596,9.2,1,5954.0,0.188,2023-02-06,2024-02-06,Cancelled,0,-869,0,3-5 yrs
+CLT-0240,Cyber,Technology,TX,2,35975,-4.6,2,16165.0,0.449,2023-09-21,2024-09-20,Active,1,-642,0,0-2 yrs
+CLT-0241,Commercial Auto,Construction,NY,2,15760,3.5,2,25045.0,1.589,2023-05-02,2024-05-01,Active,0,-784,1,0-2 yrs
+CLT-0242,General Liability,Hospitality,OH,14,22270,-3.7,0,0.0,0.0,2023-05-23,2024-05-22,Active,1,-763,0,10+ yrs
+CLT-0243,General Liability,Hospitality,OH,1,34544,-3.9,2,24769.0,0.717,2023-12-09,2024-12-08,Pending Renewal,0,-563,0,0-2 yrs
+CLT-0244,Commercial Auto,Retail,NY,8,23561,3.3,2,11761.0,0.499,2023-09-06,2024-09-05,Cancelled,1,-657,0,6-10 yrs
+CLT-0245,Commercial Auto,Manufacturing,GA,3,25070,3.3,0,0.0,0.0,2023-04-20,2024-04-19,Cancelled,1,-796,0,3-5 yrs
+CLT-0246,Commercial Auto,Manufacturing,IL,3,22809,18.6,2,8776.0,0.385,2023-10-04,2024-10-03,Active,1,-629,0,3-5 yrs
+CLT-0247,Property,Construction,NC,6,16990,24.2,0,0.0,0.0,2023-03-09,2024-03-08,Active,1,-838,0,6-10 yrs
+CLT-0248,General Liability,Construction,TX,13,10469,6.1,0,0.0,0.0,2023-10-20,2024-10-19,Active,1,-613,0,10+ yrs
+CLT-0249,Property,Hospitality,GA,8,39964,7.9,2,11238.0,0.281,2023-10-23,2024-10-22,Active,1,-610,0,6-10 yrs
+CLT-0250,Commercial Auto,Healthcare,TX,13,10036,20.3,0,0.0,0.0,2023-08-31,2024-08-30,Cancelled,1,-663,0,10+ yrs
+CLT-0251,General Liability,Retail,NC,9,20300,3.0,2,19786.0,0.975,2023-05-05,2024-05-04,Pending Renewal,1,-781,1,6-10 yrs
+CLT-0252,Property,Retail,IL,9,32690,-0.3,2,9309.0,0.285,2023-08-31,2024-08-30,Active,1,-663,0,6-10 yrs
+CLT-0253,Property,Hospitality,OH,4,41217,20.6,2,22530.0,0.547,2023-07-28,2024-07-27,Active,1,-697,0,3-5 yrs
+CLT-0254,Commercial Auto,Technology,GA,14,21304,-3.6,1,13772.0,0.646,2023-04-08,2024-04-07,Pending Renewal,1,-808,0,10+ yrs
+CLT-0255,General Liability,Healthcare,FL,5,27464,13.6,2,23884.0,0.87,2023-02-18,2024-02-18,Active,1,-857,1,3-5 yrs
+CLT-0256,Commercial Auto,Hospitality,FL,2,16227,11.9,0,0.0,0.0,2023-02-19,2024-02-19,Pending Renewal,1,-856,0,0-2 yrs
+CLT-0257,General Liability,Healthcare,NC,11,30671,5.4,2,27501.0,0.897,2023-12-04,2024-12-03,Active,0,-568,1,10+ yrs
+CLT-0258,Cyber,Healthcare,FL,9,23657,4.5,1,12527.0,0.53,2023-08-09,2024-08-08,Cancelled,1,-685,0,6-10 yrs
+CLT-0259,Workers Comp,Healthcare,OH,8,49352,18.2,1,4899.0,0.099,2023-07-01,2024-06-30,Active,1,-724,0,6-10 yrs
+CLT-0260,Workers Comp,Hospitality,NC,3,12207,-2.4,1,3621.0,0.297,2023-08-05,2024-08-04,Pending Renewal,1,-689,0,3-5 yrs
+CLT-0261,Workers Comp,Retail,OH,11,51959,2.1,1,9687.0,0.186,2023-07-30,2024-07-29,Cancelled,1,-695,0,10+ yrs
+CLT-0262,Commercial Auto,Retail,IL,12,19230,17.0,1,4872.0,0.253,2023-08-28,2024-08-27,Active,1,-666,0,10+ yrs
+CLT-0263,Cyber,Healthcare,TX,13,21752,11.4,2,26030.0,1.197,2023-01-28,2024-01-28,Active,1,-878,1,10+ yrs
+CLT-0264,General Liability,Technology,IL,9,11914,-1.2,3,21900.0,1.838,2023-12-11,2024-12-10,Pending Renewal,0,-561,1,6-10 yrs
+CLT-0265,Property,Manufacturing,IL,3,37355,21.5,2,27909.0,0.747,2023-12-01,2024-11-30,Active,0,-571,0,3-5 yrs
+CLT-0266,General Liability,Hospitality,OH,9,11836,6.8,0,0.0,0.0,2023-11-27,2024-11-26,Active,1,-575,0,6-10 yrs
+CLT-0267,Property,Manufacturing,NC,2,20148,19.8,0,0.0,0.0,2023-02-20,2024-02-20,Active,0,-855,0,0-2 yrs
+CLT-0268,General Liability,Technology,NC,12,24520,18.6,1,4675.0,0.191,2023-02-01,2024-02-01,Active,1,-874,0,10+ yrs
+CLT-0269,Cyber,Hospitality,FL,10,27115,13.7,0,0.0,0.0,2023-07-26,2024-07-25,Pending Renewal,1,-699,0,6-10 yrs
+CLT-0270,Property,Healthcare,CA,9,47855,9.8,2,0.0,0.507,2023-06-23,2024-06-22,Active,1,-732,0,6-10 yrs
+CLT-0271,Commercial Auto,Retail,TX,8,25416,24.4,0,0.0,0.0,2023-02-25,2024-02-25,Active,1,-850,0,6-10 yrs
+CLT-0272,General Liability,Manufacturing,OH,9,21967,-0.7,0,0.0,0.0,2023-05-08,2024-05-07,Cancelled,1,-778,0,6-10 yrs
+CLT-0273,General Liability,Construction,FL,5,23427,16.8,0,0.0,0.0,2023-04-09,2024-04-08,Active,0,-807,0,3-5 yrs
+CLT-0274,Property,Construction,GA,11,15929,0.7,1,3201.0,0.201,2023-04-08,2024-04-07,Active,1,-808,0,10+ yrs
+CLT-0275,Commercial Auto,Technology,CA,11,20646,5.1,0,0.0,0.0,2023-10-02,2024-10-01,Active,1,-631,0,10+ yrs
+CLT-0276,Commercial Auto,Healthcare,CA,2,13497,4.3,3,11756.0,0.871,2023-08-18,2024-08-17,Active,0,-676,1,0-2 yrs
+CLT-0277,Cyber,Manufacturing,OH,8,44127,23.4,1,8049.0,0.182,2023-03-13,2024-03-12,Active,1,-834,0,6-10 yrs
+CLT-0278,Commercial Auto,Healthcare,NY,12,23021,24.0,1,10220.0,0.444,2023-08-05,2024-08-04,Active,1,-689,0,10+ yrs
+CLT-0279,Commercial Auto,Manufacturing,TX,6,16255,0.5,1,14245.0,0.876,2023-04-04,2024-04-03,Pending Renewal,1,-812,1,6-10 yrs
+CLT-0280,Commercial Auto,Technology,CA,8,7272,-4.3,1,6741.0,0.927,2023-05-23,2024-05-22,Active,1,-763,1,6-10 yrs
+CLT-0281,Workers Comp,Technology,OH,11,47673,16.6,3,17991.0,0.377,2023-08-25,2024-08-24,Pending Renewal,1,-669,0,10+ yrs
+CLT-0282,Cyber,Construction,OH,5,37491,7.5,2,21699.0,0.579,2023-05-08,2024-05-07,Active,1,-778,0,3-5 yrs
+CLT-0283,General Liability,Healthcare,FL,10,11537,-2.3,2,0.0,1.808,2023-02-08,2024-02-08,Active,1,-867,1,6-10 yrs
+CLT-0284,Property,Hospitality,GA,2,27240,15.5,1,6985.0,0.256,2023-08-15,2024-08-14,Active,0,-679,0,0-2 yrs
+CLT-0285,General Liability,Construction,NY,6,29802,11.4,0,0.0,0.0,2023-10-09,2024-10-08,Active,1,-624,0,6-10 yrs
+CLT-0286,Cyber,Healthcare,TX,5,14446,24.4,3,39415.0,2.5,2023-02-20,2024-02-20,Active,0,-855,1,3-5 yrs
+CLT-0287,Property,Construction,NC,12,61476,1.8,4,22751.0,0.37,2023-01-26,2024-01-26,Active,1,-880,0,10+ yrs
+CLT-0288,Cyber,Hospitality,IL,13,23419,9.7,2,11739.0,0.501,2023-11-30,2024-11-29,Pending Renewal,1,-572,0,10+ yrs
+CLT-0289,Commercial Auto,Retail,GA,12,6458,11.3,4,36590.0,2.5,2023-10-04,2024-10-03,Pending Renewal,0,-629,1,10+ yrs
+CLT-0290,Property,Retail,GA,5,55866,18.8,1,12282.0,0.22,2023-01-08,2024-01-08,Cancelled,1,-898,0,3-5 yrs
+CLT-0291,Commercial Auto,Retail,FL,13,12903,11.5,0,0.0,0.0,2023-02-17,2024-02-17,Pending Renewal,1,-858,0,10+ yrs
+CLT-0292,General Liability,Retail,NC,1,21794,13.4,0,0.0,0.0,2023-05-02,2024-05-01,Cancelled,1,-784,0,0-2 yrs
+CLT-0293,General Liability,Manufacturing,CA,2,9369,1.8,1,10778.0,1.15,2023-03-27,2024-03-26,Active,0,-820,1,0-2 yrs
+CLT-0294,Property,Retail,CA,8,11142,20.4,2,11555.0,1.037,2023-07-28,2024-07-27,Active,0,-697,1,6-10 yrs
+CLT-0295,Property,Unknown,FL,13,46089,7.9,2,22352.0,0.485,2023-09-06,2024-09-05,Active,1,-657,0,10+ yrs
+CLT-0296,Cyber,Technology,OH,14,26819,-0.8,1,14282.0,0.533,2023-09-04,2024-09-03,Active,1,-659,0,10+ yrs
+CLT-0297,Cyber,Technology,CA,13,29757,14.9,2,0.0,0.239,2023-04-20,2024-04-19,Active,1,-796,0,10+ yrs
+CLT-0298,Commercial Auto,Manufacturing,NY,3,22359,1.5,0,0.0,0.0,2023-07-25,2024-07-24,Cancelled,1,-700,0,3-5 yrs
+CLT-0299,Property,Retail,TX,10,46563,-2.1,3,24774.0,0.532,2023-01-31,2024-01-31,Pending Renewal,1,-875,0,6-10 yrs
+CLT-0300,General Liability,Retail,GA,3,11243,20.9,0,0.0,0.0,2023-03-26,2024-03-25,Pending Renewal,0,-821,0,3-5 yrs
+CLT-0301,Cyber,Retail,GA,8,21028,8.8,4,58188.0,2.5,2023-07-14,2024-07-13,Active,0,-711,1,6-10 yrs
+CLT-0302,Cyber,Construction,NY,8,41470,17.5,2,0.0,0.402,2023-01-02,2024-01-02,Active,0,-904,0,6-10 yrs
+CLT-0303,General Liability,Healthcare,NC,2,29098,3.7,2,24000.0,0.825,2023-07-19,2024-07-18,Active,0,-706,1,0-2 yrs
+CLT-0304,Cyber,Construction,CA,8,28373,18.6,3,28139.0,0.992,2023-05-16,2024-05-15,Active,0,-770,1,6-10 yrs
+CLT-0305,Commercial Auto,Healthcare,GA,11,10252,-1.6,1,9453.0,0.922,2023-08-21,2024-08-20,Active,1,-673,1,10+ yrs
+CLT-0306,Property,Retail,IL,13,27613,5.7,1,6337.0,0.229,2023-05-27,2024-05-26,Active,1,-759,0,10+ yrs
+CLT-0307,General Liability,Retail,NC,13,27958,24.3,3,16810.0,0.601,2023-08-05,2024-08-04,Active,1,-689,0,10+ yrs
+CLT-0308,Property,Construction,TX,1,57814,18.8,2,12912.0,0.223,2023-12-23,2024-12-22,Cancelled,1,-549,0,0-2 yrs
+CLT-0309,Cyber,Construction,TX,6,32678,9.9,1,9675.0,0.296,2023-10-12,2024-10-11,Pending Renewal,1,-621,0,6-10 yrs
+CLT-0310,Cyber,Healthcare,GA,8,37857,5.2,1,3349.0,0.088,2023-12-05,2024-12-04,Active,1,-567,0,6-10 yrs
+CLT-0311,General Liability,Technology,FL,3,28999,21.2,2,27773.0,0.958,2023-09-07,2024-09-06,Pending Renewal,0,-656,1,3-5 yrs
+CLT-0312,Commercial Auto,Healthcare,NC,8,7868,11.3,0,0.0,0.0,2023-03-21,2024-03-20,Pending Renewal,1,-826,0,6-10 yrs
+CLT-0313,Workers Comp,Unknown,GA,12,28077,17.8,3,16923.0,0.603,2023-04-08,2024-04-07,Cancelled,1,-808,0,10+ yrs
+CLT-0314,General Liability,Hospitality,FL,1,10589,17.6,2,18438.0,1.741,2023-06-01,2024-05-31,Active,0,-754,1,0-2 yrs
+CLT-0315,Workers Comp,Construction,GA,11,19585,-4.5,2,23042.0,1.177,2023-04-22,2024-04-21,Active,0,-794,1,10+ yrs
+CLT-0316,Workers Comp,Hospitality,IL,11,48116,-1.2,0,0.0,0.0,2023-01-30,2024-01-30,Active,1,-876,0,10+ yrs
+CLT-0317,Commercial Auto,Manufacturing,NC,9,15140,14.8,0,0.0,0.0,2023-10-24,2024-10-23,Pending Renewal,1,-609,0,6-10 yrs
+CLT-0318,Workers Comp,Construction,OH,13,33091,-0.2,0,0.0,0.0,2023-10-05,2024-10-04,Active,1,-628,0,10+ yrs
+CLT-0319,Workers Comp,Manufacturing,TX,11,17030,2.7,2,12296.0,0.722,2023-02-01,2024-02-01,Pending Renewal,1,-874,0,10+ yrs
+CLT-0320,Commercial Auto,Technology,GA,13,11526,23.4,1,6756.0,0.586,2023-06-10,2024-06-09,Active,1,-745,0,10+ yrs
+CLT-0321,Workers Comp,Healthcare,IL,9,19361,11.8,2,26075.0,1.347,2023-01-30,2024-01-30,Pending Renewal,1,-876,1,6-10 yrs
+CLT-0322,Workers Comp,Hospitality,FL,5,18278,17.5,0,0.0,0.0,2023-01-26,2024-01-26,Active,0,-880,0,3-5 yrs
+CLT-0323,Workers Comp,Healthcare,FL,10,37708,11.7,3,25726.0,0.682,2023-10-27,2024-10-26,Cancelled,1,-606,0,6-10 yrs
+CLT-0324,General Liability,Manufacturing,TX,4,13706,11.6,1,7555.0,0.551,2023-09-02,2024-09-01,Active,1,-661,0,3-5 yrs
+CLT-0325,General Liability,Hospitality,NY,11,24960,-2.2,3,20397.0,0.817,2023-09-15,2024-09-14,Pending Renewal,1,-648,1,10+ yrs
+CLT-0326,General Liability,Healthcare,GA,6,7753,5.3,3,19285.0,2.487,2023-09-29,2024-09-28,Active,0,-634,1,6-10 yrs
+CLT-0327,Commercial Auto,Construction,NC,12,7689,3.5,1,4096.0,0.533,2023-03-22,2024-03-21,Cancelled,1,-825,0,10+ yrs
+CLT-0328,Cyber,Retail,CA,7,17795,6.7,4,27111.0,1.524,2023-01-30,2024-01-30,Pending Renewal,0,-876,1,6-10 yrs
+CLT-0329,Workers Comp,Manufacturing,FL,5,35867,19.0,2,7033.0,0.196,2023-09-18,2024-09-17,Pending Renewal,0,-645,0,3-5 yrs
+CLT-0330,Workers Comp,Healthcare,NC,11,39412,6.2,2,24743.0,0.628,2023-02-11,2024-02-11,Active,1,-864,0,10+ yrs
+CLT-0331,Commercial Auto,Manufacturing,NC,13,14461,8.6,2,15557.0,1.076,2023-04-06,2024-04-05,Active,1,-810,1,10+ yrs
+CLT-0332,Workers Comp,Manufacturing,OH,10,29060,6.9,1,8326.0,0.287,2023-02-05,2024-02-05,Active,1,-870,0,6-10 yrs
+CLT-0333,General Liability,Hospitality,NC,9,27735,-2.2,1,13723.0,0.495,2023-11-01,2024-10-31,Cancelled,1,-601,0,6-10 yrs
+CLT-0334,Cyber,Hospitality,NC,3,8093,8.2,0,0.0,0.0,2023-02-04,2024-02-04,Active,1,-871,0,3-5 yrs
+CLT-0335,Property,Retail,OH,7,29759,0.9,2,6193.0,0.208,2023-12-12,2024-12-11,Pending Renewal,1,-560,0,6-10 yrs
+CLT-0336,Workers Comp,Construction,FL,10,45841,0.6,0,0.0,0.0,2023-05-01,2024-04-30,Active,1,-785,0,6-10 yrs
+CLT-0337,General Liability,Unknown,NC,10,24096,-2.2,2,11691.0,0.485,2023-07-26,2024-07-25,Pending Renewal,1,-699,0,6-10 yrs
+CLT-0338,Property,Healthcare,NY,11,29547,5.7,2,8582.0,0.29,2023-03-03,2024-03-02,Pending Renewal,1,-844,0,10+ yrs
+CLT-0339,Cyber,Technology,NY,5,41457,17.7,1,12217.0,0.295,2023-10-19,2024-10-18,Active,0,-614,0,3-5 yrs
+CLT-0340,Property,Manufacturing,IL,14,53494,3.3,2,18011.0,0.337,2023-05-07,2024-05-06,Active,1,-779,0,10+ yrs
+CLT-0341,General Liability,Manufacturing,OH,7,13946,4.4,2,16410.0,1.177,2023-10-24,2024-10-23,Pending Renewal,0,-609,1,6-10 yrs
+CLT-0342,Property,Retail,IL,2,46490,9.7,2,11988.0,0.258,2023-11-01,2024-10-31,Active,1,-601,0,0-2 yrs
+CLT-0343,Commercial Auto,Construction,OH,4,17904,0.9,3,28708.0,1.603,2023-01-21,2024-01-21,Pending Renewal,0,-885,1,3-5 yrs
+CLT-0344,Property,Technology,GA,2,33065,21.9,1,6292.0,0.19,2023-11-14,2024-11-13,Active,1,-588,0,0-2 yrs
+CLT-0345,Workers Comp,Hospitality,GA,14,25513,9.7,3,41456.0,1.625,2023-02-11,2024-02-11,Active,0,-864,1,10+ yrs
+CLT-0346,Workers Comp,Hospitality,NC,13,24460,8.4,2,11164.0,0.456,2023-08-03,2024-08-02,Pending Renewal,1,-691,0,10+ yrs
+CLT-0347,Commercial Auto,Healthcare,CA,13,18386,11.7,0,0.0,0.0,2023-12-03,2024-12-02,Cancelled,1,-569,0,10+ yrs
+CLT-0348,General Liability,Technology,GA,12,19272,-0.0,2,19425.0,1.008,2023-10-26,2024-10-25,Cancelled,1,-607,1,10+ yrs
+CLT-0349,Workers Comp,Hospitality,CA,7,46433,13.4,2,25883.0,0.557,2023-10-17,2024-10-16,Pending Renewal,1,-616,0,6-10 yrs
+CLT-0350,Cyber,Healthcare,GA,2,32610,5.9,2,23108.0,0.709,2023-09-25,2024-09-24,Active,1,-638,0,0-2 yrs
+CLT-0351,Workers Comp,Construction,TX,13,12146,21.9,0,0.0,0.0,2023-06-11,2024-06-10,Pending Renewal,0,-744,0,10+ yrs
+CLT-0352,Workers Comp,Healthcare,GA,14,37807,0.1,0,0.0,0.0,2023-05-14,2024-05-13,Pending Renewal,1,-772,0,10+ yrs
+CLT-0353,General Liability,Hospitality,IL,11,14134,10.2,1,5806.0,0.411,2023-04-15,2024-04-14,Active,1,-801,0,10+ yrs
+CLT-0354,Property,Retail,FL,1,43604,12.9,0,0.0,0.0,2023-12-09,2024-12-08,Cancelled,1,-563,0,0-2 yrs
+CLT-0355,Workers Comp,Retail,NC,9,39605,-4.0,2,26572.0,0.671,2023-06-10,2024-06-09,Active,1,-745,0,6-10 yrs
+CLT-0356,Commercial Auto,Retail,IL,1,9693,5.9,4,51380.0,2.5,2023-05-03,2024-05-02,Active,0,-783,1,0-2 yrs
+CLT-0357,Property,Hospitality,FL,8,36127,17.0,3,24860.0,0.688,2023-05-16,2024-05-15,Pending Renewal,1,-770,0,6-10 yrs
+CLT-0358,Cyber,Retail,NY,2,14637,19.6,3,13766.0,0.94,2023-07-22,2024-07-21,Active,0,-703,1,0-2 yrs
+CLT-0359,General Liability,Unknown,IL,12,7570,4.4,1,7587.0,1.002,2023-03-09,2024-03-08,Cancelled,1,-838,1,10+ yrs
+CLT-0360,Cyber,Construction,NY,8,21692,19.0,2,20864.0,0.962,2023-12-10,2024-12-09,Active,0,-562,1,6-10 yrs
+CLT-0361,Property,Healthcare,CA,13,30961,24.0,3,0.0,0.819,2023-11-27,2024-11-26,Cancelled,0,-575,1,10+ yrs
+CLT-0362,Property,Healthcare,CA,3,65751,20.7,1,12362.0,0.188,2023-06-03,2024-06-02,Active,0,-752,0,3-5 yrs
+CLT-0363,Property,Hospitality,TX,6,35549,-1.5,2,29942.0,0.842,2023-08-23,2024-08-22,Cancelled,0,-671,1,6-10 yrs
+CLT-0364,Cyber,Retail,GA,3,20008,17.2,2,10587.0,0.529,2023-06-11,2024-06-10,Active,0,-744,0,3-5 yrs
+CLT-0365,Property,Retail,IL,14,42926,4.6,3,25547.0,0.595,2023-02-07,2024-02-07,Active,1,-868,0,10+ yrs
+CLT-0366,Cyber,Manufacturing,NY,7,10828,24.7,1,8171.0,0.755,2023-01-05,2024-01-05,Active,1,-901,1,6-10 yrs
+CLT-0367,Property,Construction,FL,10,63891,9.6,1,6653.0,0.104,2023-08-23,2024-08-22,Cancelled,1,-671,0,6-10 yrs
+CLT-0368,Commercial Auto,Technology,CA,9,18786,-1.3,2,10754.0,0.572,2023-11-15,2024-11-14,Cancelled,1,-587,0,6-10 yrs
+CLT-0369,Property,Healthcare,GA,2,52516,9.7,1,3788.0,0.072,2023-10-16,2024-10-15,Cancelled,0,-617,0,0-2 yrs
+CLT-0370,Cyber,Manufacturing,CA,12,13892,4.7,4,54581.0,2.5,2023-02-21,2024-02-21,Active,1,-854,1,10+ yrs
+CLT-0371,Workers Comp,Manufacturing,FL,12,27426,24.9,1,8038.0,0.293,2023-02-07,2024-02-07,Active,1,-868,0,10+ yrs
+CLT-0372,Property,Hospitality,GA,14,34247,24.4,3,26888.0,0.785,2023-10-03,2024-10-02,Cancelled,1,-630,1,10+ yrs
+CLT-0373,Workers Comp,Healthcare,GA,5,45981,14.7,2,28006.0,0.609,2023-04-20,2024-04-19,Active,1,-796,0,3-5 yrs
+CLT-0374,Commercial Auto,Hospitality,NY,13,4527,-1.1,0,0.0,0.0,2023-09-17,2024-09-16,Active,1,-646,0,10+ yrs
+CLT-0375,General Liability,Technology,NY,6,15025,15.6,1,4566.0,0.304,2023-05-16,2024-05-15,Cancelled,1,-770,0,6-10 yrs
+CLT-0376,Commercial Auto,Manufacturing,IL,4,26577,-2.2,1,9785.0,0.368,2023-03-09,2024-03-08,Cancelled,0,-838,0,3-5 yrs
+CLT-0377,Property,Manufacturing,IL,4,37118,-4.1,2,0.0,0.448,2023-06-28,2024-06-27,Active,1,-727,0,3-5 yrs
+CLT-0378,Workers Comp,Construction,OH,4,26213,19.7,4,50266.0,1.918,2023-02-05,2024-02-05,Active,0,-870,1,3-5 yrs
+CLT-0379,Workers Comp,Technology,NC,2,14392,1.3,2,23381.0,1.625,2023-05-06,2024-05-05,Active,0,-780,1,0-2 yrs
+CLT-0380,Cyber,Manufacturing,OH,4,44031,6.4,1,11284.0,0.256,2023-07-09,2024-07-08,Cancelled,1,-716,0,3-5 yrs
+CLT-0381,Workers Comp,Technology,TX,11,9901,24.2,1,7086.0,0.716,2023-05-26,2024-05-25,Active,1,-760,0,10+ yrs
+CLT-0382,Cyber,Healthcare,CA,1,35144,5.1,4,50638.0,1.441,2023-03-22,2024-03-21,Active,0,-825,1,0-2 yrs
+CLT-0383,General Liability,Retail,IL,12,29057,9.7,2,7257.0,0.25,2023-08-13,2024-08-12,Pending Renewal,1,-681,0,10+ yrs
+CLT-0384,Property,Manufacturing,NY,6,24401,22.5,5,24577.0,1.007,2023-10-06,2024-10-05,Pending Renewal,0,-627,1,6-10 yrs
+CLT-0385,Cyber,Construction,FL,1,32683,-1.7,3,21082.0,0.645,2023-12-27,2024-12-26,Active,1,-545,0,0-2 yrs
+CLT-0386,General Liability,Healthcare,NY,10,8787,17.8,0,0.0,0.0,2023-06-04,2024-06-03,Active,1,-751,0,6-10 yrs
+CLT-0387,Workers Comp,Technology,CA,6,20567,24.6,5,29099.0,1.415,2023-11-10,2024-11-09,Active,0,-592,1,6-10 yrs
+CLT-0388,Workers Comp,Hospitality,OH,1,44455,22.0,1,12961.0,0.292,2023-12-01,2024-11-30,Active,0,-571,0,0-2 yrs
+CLT-0389,General Liability,Healthcare,NY,6,31940,14.6,0,0.0,0.0,2023-09-28,2024-09-27,Active,1,-635,0,6-10 yrs
+CLT-0390,Workers Comp,Manufacturing,NC,10,36381,4.4,1,6655.0,0.183,2023-01-05,2024-01-05,Active,1,-901,0,6-10 yrs
+CLT-0391,General Liability,Technology,TX,8,21205,2.6,2,12348.0,0.582,2023-12-08,2024-12-07,Active,1,-564,0,6-10 yrs
+CLT-0392,Cyber,Retail,CA,11,13473,19.6,1,6358.0,0.472,2023-10-11,2024-10-10,Active,1,-622,0,10+ yrs
+CLT-0393,Cyber,Healthcare,OH,2,9866,21.4,2,12665.0,1.284,2023-06-03,2024-06-02,Active,0,-752,1,0-2 yrs
+CLT-0394,General Liability,Manufacturing,NC,2,9529,10.8,1,3431.0,0.36,2023-12-06,2024-12-05,Pending Renewal,1,-566,0,0-2 yrs
+CLT-0395,Cyber,Construction,FL,14,16025,2.3,0,0.0,0.0,2023-02-23,2024-02-23,Pending Renewal,1,-852,0,10+ yrs
+CLT-0396,Cyber,Hospitality,OH,13,20312,-1.6,1,5564.0,0.274,2023-03-10,2024-03-09,Active,1,-837,0,10+ yrs
+CLT-0397,Cyber,Technology,GA,12,21784,-2.4,4,32160.0,1.476,2023-05-16,2024-05-15,Cancelled,0,-770,1,10+ yrs
+CLT-0398,Commercial Auto,Healthcare,NC,4,12292,16.6,2,6232.0,0.507,2023-03-01,2024-02-29,Active,0,-846,0,3-5 yrs
+CLT-0399,Property,Healthcare,NC,11,24148,7.6,1,13295.0,0.551,2023-02-24,2024-02-24,Active,1,-851,0,10+ yrs
+CLT-0400,Workers Comp,Retail,TX,3,31937,22.2,1,11773.0,0.369,2023-10-11,2024-10-10,Cancelled,0,-622,0,3-5 yrs
+CLT-0401,Commercial Auto,Retail,CA,4,23068,17.2,3,43083.0,1.868,2023-03-21,2024-03-20,Active,0,-826,1,3-5 yrs
+CLT-0402,Cyber,Construction,FL,13,17988,0.7,1,12379.0,0.688,2023-05-20,2024-05-19,Pending Renewal,1,-766,0,10+ yrs
+CLT-0403,General Liability,Hospitality,TX,12,34271,13.4,2,13528.0,0.395,2023-05-25,2024-05-24,Active,1,-761,0,10+ yrs
+CLT-0404,Cyber,Construction,OH,7,40250,8.1,3,17923.0,0.445,2023-11-06,2024-11-05,Cancelled,1,-596,0,6-10 yrs
+CLT-0405,Property,Manufacturing,TX,13,19897,12.3,0,0.0,0.0,2023-04-18,2024-04-17,Active,1,-798,0,10+ yrs
+CLT-0406,Cyber,Manufacturing,NC,11,36985,17.1,0,0.0,0.0,2023-06-25,2024-06-24,Active,0,-730,0,10+ yrs
+CLT-0407,General Liability,Unknown,CA,1,23237,19.2,0,0.0,0.0,2023-04-15,2024-04-14,Pending Renewal,0,-801,0,0-2 yrs
+CLT-0408,Property,Hospitality,IL,6,42161,20.3,2,6150.0,0.146,2023-12-18,2024-12-17,Active,1,-554,0,6-10 yrs
+CLT-0409,Cyber,Construction,TX,3,22164,2.6,1,3742.0,0.169,2023-11-21,2024-11-20,Active,1,-581,0,3-5 yrs
+CLT-0410,Property,Hospitality,GA,11,38563,-4.1,2,18848.0,0.489,2023-05-16,2024-05-15,Active,1,-770,0,10+ yrs
+CLT-0411,Workers Comp,Hospitality,TX,10,26873,17.2,0,0.0,0.0,2023-09-16,2024-09-15,Cancelled,1,-647,0,6-10 yrs
+CLT-0412,Workers Comp,Technology,OH,7,33287,-1.8,2,24034.0,0.722,2023-09-08,2024-09-07,Active,1,-655,0,6-10 yrs
+CLT-0413,Cyber,Hospitality,OH,10,31048,4.4,1,4583.0,0.148,2023-05-09,2024-05-08,Active,1,-777,0,6-10 yrs
+CLT-0414,Property,Retail,FL,2,48086,-4.9,0,0.0,0.0,2023-01-27,2024-01-27,Active,1,-879,0,0-2 yrs
+CLT-0415,General Liability,Hospitality,OH,14,21974,15.5,1,5333.0,0.243,2023-02-17,2024-02-17,Pending Renewal,1,-858,0,10+ yrs
+CLT-0416,Cyber,Hospitality,NY,2,34553,0.0,3,12355.0,0.358,2023-11-21,2024-11-20,Active,1,-581,0,0-2 yrs
+CLT-0417,Workers Comp,Hospitality,CA,13,15357,14.7,2,15851.0,1.032,2023-08-05,2024-08-04,Active,0,-689,1,10+ yrs
+CLT-0418,Workers Comp,Manufacturing,CA,4,18539,9.7,2,9920.0,0.535,2023-05-22,2024-05-21,Active,1,-764,0,3-5 yrs
+CLT-0419,Cyber,Retail,IL,1,38202,-2.8,0,0.0,0.0,2023-01-23,2024-01-23,Active,1,-883,0,0-2 yrs
+CLT-0420,Property,Retail,IL,3,28739,-2.7,5,34053.0,1.185,2023-01-02,2024-01-02,Pending Renewal,0,-904,1,3-5 yrs
+CLT-0421,Workers Comp,Construction,CA,13,10030,5.2,1,6112.0,0.609,2023-06-20,2024-06-19,Cancelled,1,-735,0,10+ yrs
+CLT-0422,Property,Technology,GA,9,19458,21.0,1,4051.0,0.208,2023-03-08,2024-03-07,Pending Renewal,1,-839,0,6-10 yrs
+CLT-0423,Workers Comp,Hospitality,IL,7,19062,1.5,3,12236.0,0.642,2023-11-23,2024-11-22,Active,1,-579,0,6-10 yrs
+CLT-0424,Workers Comp,Healthcare,FL,7,52079,5.8,2,10637.0,0.204,2023-05-15,2024-05-14,Cancelled,1,-771,0,6-10 yrs
+CLT-0425,Commercial Auto,Technology,OH,13,17393,-2.9,2,7213.0,0.415,2023-03-24,2024-03-23,Pending Renewal,1,-823,0,10+ yrs
+CLT-0426,Workers Comp,Technology,CA,13,50972,17.9,1,10517.0,0.206,2023-08-15,2024-08-14,Pending Renewal,1,-679,0,10+ yrs
+CLT-0427,General Liability,Unknown,NC,11,23254,7.2,1,6447.0,0.277,2023-10-10,2024-10-09,Cancelled,1,-623,0,10+ yrs
+CLT-0428,Cyber,Technology,IL,4,25475,9.7,5,31784.0,1.248,2023-12-28,2024-12-27,Active,0,-544,1,3-5 yrs
+CLT-0429,Cyber,Hospitality,CA,2,19264,22.1,1,6983.0,0.362,2023-08-07,2024-08-06,Pending Renewal,0,-687,0,0-2 yrs
+CLT-0430,Property,Hospitality,NY,14,44350,2.0,0,0.0,0.0,2023-10-15,2024-10-14,Cancelled,1,-618,0,10+ yrs
+CLT-0431,Workers Comp,Manufacturing,TX,4,15263,19.2,1,13447.0,0.881,2023-01-05,2024-01-05,Active,0,-901,1,3-5 yrs
+CLT-0432,General Liability,Hospitality,OH,6,32947,-3.2,3,36327.0,1.103,2023-02-27,2024-02-27,Cancelled,0,-848,1,6-10 yrs
+CLT-0433,Property,Hospitality,CA,11,56613,22.0,3,35191.0,0.622,2023-02-08,2024-02-08,Cancelled,1,-867,0,10+ yrs
+CLT-0434,Commercial Auto,Retail,TX,11,11644,14.5,2,17625.0,1.514,2023-12-20,2024-12-19,Pending Renewal,0,-552,1,10+ yrs
+CLT-0435,Property,Hospitality,IL,3,63403,21.2,1,11325.0,0.179,2023-03-18,2024-03-17,Active,0,-829,0,3-5 yrs
+CLT-0436,Property,Manufacturing,TX,1,56386,-5.0,8,77065.0,1.367,2023-10-07,2024-10-06,Pending Renewal,0,-626,1,0-2 yrs
+CLT-0437,Workers Comp,Healthcare,OH,14,38983,0.1,0,0.0,0.0,2023-01-19,2024-01-19,Active,1,-887,0,10+ yrs
+CLT-0438,Commercial Auto,Retail,CA,12,7239,6.7,2,11006.0,1.52,2023-07-09,2024-07-08,Active,0,-716,1,10+ yrs
+CLT-0439,Property,Healthcare,NY,8,37302,6.4,4,26226.0,0.703,2023-10-26,2024-10-25,Active,1,-607,0,6-10 yrs
+CLT-0440,General Liability,Retail,GA,12,21183,1.8,0,0.0,0.0,2023-10-10,2024-10-09,Cancelled,1,-623,0,10+ yrs
+CLT-0441,General Liability,Construction,IL,13,12976,6.4,0,0.0,0.0,2023-03-17,2024-03-16,Pending Renewal,1,-830,0,10+ yrs
+CLT-0442,Cyber,Technology,CA,5,10498,-1.1,1,11806.0,1.125,2023-08-09,2024-08-08,Pending Renewal,0,-685,1,3-5 yrs
+CLT-0443,Commercial Auto,Construction,OH,5,21976,7.4,0,0.0,0.0,2023-03-07,2024-03-06,Active,1,-840,0,3-5 yrs
+CLT-0444,Commercial Auto,Hospitality,IL,11,7245,19.1,2,15785.0,2.179,2023-01-22,2024-01-22,Active,0,-884,1,10+ yrs
+CLT-0445,Cyber,Healthcare,FL,4,29785,9.4,0,0.0,0.0,2023-06-07,2024-06-06,Active,1,-748,0,3-5 yrs
+CLT-0446,Property,Hospitality,TX,6,62504,-4.5,1,5055.0,0.081,2023-07-06,2024-07-05,Active,1,-719,0,6-10 yrs
+CLT-0447,Commercial Auto,Technology,GA,3,24212,7.6,2,25856.0,1.068,2023-01-21,2024-01-21,Active,0,-885,1,3-5 yrs
+CLT-0448,General Liability,Retail,OH,9,14332,-4.2,1,10018.0,0.699,2023-07-03,2024-07-02,Active,1,-722,0,6-10 yrs
+CLT-0449,General Liability,Technology,FL,5,31543,24.0,3,21151.0,0.671,2023-04-18,2024-04-17,Active,0,-798,0,3-5 yrs
+CLT-0450,Workers Comp,Manufacturing,NC,3,9014,-1.2,3,37902.0,2.5,2023-12-16,2024-12-15,Cancelled,0,-556,1,3-5 yrs
+CLT-0451,Commercial Auto,Technology,CA,11,4897,16.2,2,11916.0,2.433,2023-05-08,2024-05-07,Cancelled,0,-778,1,10+ yrs
+CLT-0452,Property,Manufacturing,NY,1,44140,24.2,1,14712.0,0.333,2023-12-08,2024-12-07,Active,1,-564,0,0-2 yrs
+CLT-0453,Cyber,Technology,IL,10,21179,19.8,2,14275.0,0.674,2023-02-22,2024-02-22,Active,1,-853,0,6-10 yrs
+CLT-0454,Cyber,Manufacturing,TX,12,21992,16.0,4,28190.0,1.282,2023-07-01,2024-06-30,Active,0,-724,1,10+ yrs
+CLT-0455,Property,Healthcare,IL,6,42044,20.2,1,6742.0,0.16,2023-10-14,2024-10-13,Active,1,-619,0,6-10 yrs
+CLT-0456,Workers Comp,Hospitality,GA,2,17630,24.5,2,8930.0,0.507,2023-07-28,2024-07-27,Pending Renewal,1,-697,0,0-2 yrs
+CLT-0457,Cyber,Hospitality,CA,13,15440,13.6,2,8667.0,0.561,2023-11-14,2024-11-13,Active,1,-588,0,10+ yrs
+CLT-0458,Commercial Auto,Construction,IL,3,15403,11.8,3,32331.0,2.099,2023-03-21,2024-03-20,Pending Renewal,1,-826,1,3-5 yrs
+CLT-0459,Workers Comp,Hospitality,TX,1,42941,13.8,0,0.0,0.0,2023-05-02,2024-05-01,Pending Renewal,0,-784,0,0-2 yrs
+CLT-0460,Commercial Auto,Retail,CA,9,18438,11.0,0,0.0,0.0,2023-03-25,2024-03-24,Active,1,-822,0,6-10 yrs
+CLT-0461,General Liability,Technology,IL,8,14920,14.1,3,14079.0,0.944,2023-04-01,2024-03-31,Active,1,-815,1,6-10 yrs
+CLT-0462,Workers Comp,Construction,NY,12,28365,8.5,1,9546.0,0.337,2023-07-31,2024-07-30,Active,1,-694,0,10+ yrs
+CLT-0463,Cyber,Retail,OH,2,13899,1.6,0,0.0,0.0,2023-01-13,2024-01-13,Active,1,-893,0,0-2 yrs
+CLT-0464,Workers Comp,Retail,CA,12,12358,-1.4,1,3543.0,0.287,2023-04-02,2024-04-01,Pending Renewal,1,-814,0,10+ yrs
+CLT-0465,Workers Comp,Manufacturing,OH,11,44221,-2.9,5,54383.0,1.23,2023-06-20,2024-06-19,Active,1,-735,1,10+ yrs
+CLT-0466,Workers Comp,Hospitality,NC,8,20942,2.9,2,18843.0,0.9,2023-07-30,2024-07-29,Active,0,-695,1,6-10 yrs
+CLT-0467,Workers Comp,Healthcare,CA,12,16999,-3.6,1,3984.0,0.234,2023-12-09,2024-12-08,Active,1,-563,0,10+ yrs
+CLT-0468,Commercial Auto,Healthcare,NY,14,20061,12.0,2,6838.0,0.341,2023-05-08,2024-05-07,Active,1,-778,0,10+ yrs
+CLT-0469,General Liability,Construction,OH,9,24541,3.5,1,14877.0,0.606,2023-05-17,2024-05-16,Active,1,-769,0,6-10 yrs
+CLT-0470,Property,Healthcare,FL,1,45825,19.7,1,3360.0,0.073,2023-03-23,2024-03-22,Active,1,-824,0,0-2 yrs
+CLT-0471,Workers Comp,Technology,TX,13,19300,-2.8,2,16668.0,0.864,2023-12-26,2024-12-25,Active,0,-546,1,10+ yrs
+CLT-0472,Cyber,Healthcare,FL,5,16224,1.8,3,27166.0,1.674,2023-02-25,2024-02-25,Pending Renewal,0,-850,1,3-5 yrs
+CLT-0473,Workers Comp,Construction,IL,8,18936,16.9,1,4407.0,0.233,2023-07-15,2024-07-14,Cancelled,1,-710,0,6-10 yrs
+CLT-0474,Cyber,Healthcare,NY,11,14015,13.0,0,0.0,0.0,2023-01-20,2024-01-20,Active,1,-886,0,10+ yrs
+CLT-0475,Commercial Auto,Technology,FL,14,19253,-3.1,0,0.0,0.0,2023-08-29,2024-08-28,Cancelled,1,-665,0,10+ yrs
+CLT-0476,Cyber,Manufacturing,CA,2,39300,21.3,4,48560.0,1.236,2023-04-24,2024-04-23,Active,0,-792,1,0-2 yrs
+CLT-0477,Property,Construction,IL,4,50837,21.3,0,0.0,0.0,2023-04-13,2024-04-12,Active,1,-803,0,3-5 yrs
+CLT-0478,General Liability,Manufacturing,IL,7,29762,4.9,1,10654.0,0.358,2023-08-24,2024-08-23,Active,1,-670,0,6-10 yrs
+CLT-0479,Cyber,Manufacturing,FL,3,22679,5.2,3,44466.0,1.961,2023-06-29,2024-06-28,Cancelled,0,-726,1,3-5 yrs
+CLT-0480,Cyber,Manufacturing,NC,13,32027,24.7,2,24432.0,0.763,2023-06-06,2024-06-05,Active,1,-749,1,10+ yrs
+CLT-0481,General Liability,Retail,FL,12,16627,13.8,0,0.0,0.0,2023-04-27,2024-04-26,Pending Renewal,1,-789,0,10+ yrs
+CLT-0482,Property,Hospitality,NC,5,39902,10.9,1,8357.0,0.209,2023-04-25,2024-04-24,Active,1,-791,0,3-5 yrs
+CLT-0483,Workers Comp,Retail,NY,8,30673,20.1,1,10425.0,0.34,2023-01-13,2024-01-13,Active,1,-893,0,6-10 yrs
+CLT-0484,Cyber,Hospitality,TX,12,14133,3.6,3,32953.0,2.332,2023-12-04,2024-12-03,Active,0,-568,1,10+ yrs
+CLT-0485,General Liability,Manufacturing,FL,10,17612,7.9,0,0.0,0.0,2023-04-09,2024-04-08,Cancelled,1,-807,0,6-10 yrs
+CLT-0486,Commercial Auto,Construction,GA,3,26186,3.0,0,0.0,0.0,2023-07-24,2024-07-23,Active,1,-701,0,3-5 yrs
+CLT-0487,General Liability,Hospitality,NC,4,13457,18.7,0,0.0,0.0,2023-06-18,2024-06-17,Cancelled,0,-737,0,3-5 yrs
+CLT-0488,Commercial Auto,Technology,FL,14,7510,12.2,0,0.0,0.0,2023-05-23,2024-05-22,Pending Renewal,1,-763,0,10+ yrs
+CLT-0489,Property,Unknown,OH,9,34021,14.8,1,6347.0,0.187,2023-02-05,2024-02-05,Cancelled,1,-870,0,6-10 yrs
+CLT-0490,Workers Comp,Healthcare,CA,14,44565,2.6,0,0.0,0.0,2023-05-23,2024-05-22,Active,1,-763,0,10+ yrs
+CLT-0491,General Liability,Hospitality,GA,14,23464,1.6,2,8389.0,0.358,2023-06-29,2024-06-28,Pending Renewal,1,-726,0,10+ yrs
+CLT-0492,Cyber,Construction,GA,7,33036,9.7,2,20476.0,0.62,2023-11-25,2024-11-24,Active,1,-577,0,6-10 yrs
+CLT-0493,Property,Retail,NC,1,21433,17.1,2,18566.0,0.866,2023-09-18,2024-09-17,Active,0,-645,1,0-2 yrs
+CLT-0494,General Liability,Manufacturing,OH,14,24568,10.8,2,12086.0,0.492,2023-07-24,2024-07-23,Active,1,-701,0,10+ yrs
+CLT-0495,Cyber,Healthcare,OH,12,19631,-4.0,3,25954.0,1.322,2023-12-14,2024-12-13,Active,0,-558,1,10+ yrs
+CLT-0496,General Liability,Technology,IL,4,31029,21.1,2,17813.0,0.574,2023-10-02,2024-10-01,Active,0,-631,0,3-5 yrs
+CLT-0497,Commercial Auto,Retail,NC,4,18659,-3.1,1,5340.0,0.286,2023-06-19,2024-06-18,Pending Renewal,1,-736,0,3-5 yrs
+CLT-0498,General Liability,Retail,TX,9,11965,23.7,0,0.0,0.0,2023-01-15,2024-01-15,Active,1,-891,0,6-10 yrs
+CLT-0499,General Liability,Manufacturing,CA,6,7938,-4.2,3,37113.0,2.5,2023-03-01,2024-02-29,Cancelled,0,-846,1,6-10 yrs
+CLT-0500,General Liability,Hospitality,NY,9,7278,15.8,1,12497.0,1.717,2023-05-14,2024-05-13,Active,0,-772,1,6-10 yrs
